@@ -17,13 +17,13 @@ const { resize, intersection } = Obsidium;
 const ro = resize(element).on('resize', ([ent]) => ent.contentBoxSize);
 
 const io = intersection(element).on('intersect', function ([ent]) {
-	this.dump;
+	this.dump();
 	ent.isIntersecting; 
 });
 
 // subscribe method
 const mo = Obsidium.mutation(element).subscribe(([rec], obs) => {
-	obs.dump;
+	obs.dump();
 	rec.target; 
 });
 ```
