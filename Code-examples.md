@@ -1,5 +1,7 @@
 ### Obsidium
 
+Don't feel overwhelmed. Once you see the pattern, implementation couldn't be simpler.
+
 ```ts
 import { Mutation, Obsidium } from './obsidium';
 
