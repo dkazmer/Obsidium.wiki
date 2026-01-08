@@ -17,8 +17,7 @@ const { resize, intersection } = Obsidium;
 const ro = resize(element).on('resize', ([ent]) => ent.contentBoxSize);
 
 const io = intersection(element).on('intersect', function ([ent]) {
-	this.dump();
-	ent.isIntersecting; 
+	ent.isIntersecting && this.dump();
 });
 
 // subscribe method
