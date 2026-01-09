@@ -1,5 +1,3 @@
-### Release notes
-
 ## 2.0.0
 - **breaking:** pass the iterable over the individual entry,
     - making subs more manageable, letting you iterate _within_ your callback;
@@ -13,7 +11,7 @@
 - precise `this` context for all notifier callbacks
 
 ## 1.1.1
-- properly typed `this` context for all notifer callbacks
+- properly typed `this` context for all notifier callbacks
 
 ## 1.1.0
 - precise types in `Notify` interface
@@ -29,5 +27,4 @@
 
 ---
 <img src="https://webshifted.com/tribute/imgs/blog.gif" align="right" />
-
 { Coded by [human](https://github.com/dkazmer) }
