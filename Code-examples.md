@@ -40,3 +40,9 @@ const multiObs = Obsidia<IntersectionObserver | ResizeObserver>(element)
 		// caution: dumping here will destroy ALL attached observers
 	});
 ```
+
+---
+<!-- ![Coded by human ><](https://webshifted.com/tribute/imgs/blog.gif) -->
+<img src="https://webshifted.com/tribute/imgs/blog.gif" align="right" />
+
+{ Coded by [human](https://github.com/dkazmer) }
