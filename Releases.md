@@ -26,3 +26,8 @@
 
 ## 1.0.0
 - initial release
+
+---
+<img src="https://webshifted.com/tribute/imgs/blog.gif" align="right" />
+
+{ Coded by [human](https://github.com/dkazmer) }
