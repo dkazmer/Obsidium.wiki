@@ -35,8 +35,13 @@ const multiObs = Obsidia<IntersectionObserver | ResizeObserver>(element)
 	.on('intersect', ([ent]) => {
 		ent.boundingClientRect;
 	})
-	.on('resize', ([ent]) => {
+	.on('resize', function ([ent], _obs) {
 		ent.contentBoxSize;
-		// caution: dumping here will destroy ALL attached observers
+
+		// destroys only Resize observer:
+		this.dump();
+		_obs.dump();
+		// destroys all observers:
+		multiObs.dump();
 	});
 ```
