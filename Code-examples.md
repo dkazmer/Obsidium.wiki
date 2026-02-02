@@ -1,6 +1,5 @@
-### Obsidium
-
-Don't feel overwhelmed. Once you see the pattern, implementation couldn't be simpler.
+### Method mode
+> `Obsidium[method](element)`
 
 ```ts
 import { Mutation, Obsidium } from './obsidium';
@@ -20,18 +19,19 @@ const io = intersection(element).on('intersect', function ([ent]) {
 	ent.isIntersecting && this.dump();
 });
 
-// subscribe method
+// subscribe
 const mo = Obsidium.mutation(element).subscribe(([rec], obs) => {
 	obs.dump();
 	rec.target; 
 });
 ```
 
-### Obsidia
+### Function mode
+> `Obsidium(element)`
 
 ```ts
 // element watched for both resize & intersection occurrences
-const multiObs = Obsidia<IntersectionObserver | ResizeObserver>(element)
+const multiObs = Obsidium<IntersectionObserver | ResizeObserver>(element)
 	.on('intersect', ([ent]) => {
 		ent.boundingClientRect;
 	})
