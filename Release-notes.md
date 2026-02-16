@@ -1,3 +1,7 @@
+## 3.1.0
+- added read-only state tracker: `instance.state`
+- unused code stripping, further reducing file size (Bun powered)
+
 ## 3.0.0
 - **breaking:** absorbed `Obsidia` into flagship `Obsidium`.
 	- the differentiating factor resulting in two modes:
